@@ -46,7 +46,7 @@ I am not an expert, I just really like to learn, tinker around and experiment wi
 
 ---
 
-## 🌱 What I'm Into
+## 🌱I'm Into...
 
 <table align="center">
 <tr>
