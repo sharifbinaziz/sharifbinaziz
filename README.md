@@ -7,7 +7,7 @@
 <p align="center">
 <a href="https://sharifbinaziz.web.app"><img src="https://img.shields.io/badge/Portfolio-sharifbinaziz.web.app-FFCA28?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0d1117" alt="Portfolio"/></a>
           <a href="https://shaspie.vercel.app/"><img src="https://img.shields.io/badge/Blog-shaspie.vercel.app-ffffff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Blog"/></a>
-          <img src="https://img.shields.io/badge/%F0%9F%A4%96%20ROBOTICS-FAVORITE-00C2FF?style=for-the-badge&labelColor=0d1117" alt="Robotics"/>
+          
 </p>
 
 ---
