@@ -29,15 +29,14 @@ I am not an expert, I just really like to learn, tinker around and experiment wi
 
 <p align="center">
 <img src="https://img.shields.io/badge/%20-FIREBASE-FFCA28?style=for-the-badge&logo=firebase&logoColor=FFCA28&labelColor=0d1117" alt="Firebase"/>
-<img src="https://img.shields.io/badge/%20-SUPABASE-3FCF8E?style=for-the-badge&logo=supabase&logoColor=3FCF8E&labelColor=0d1117" alt="Supabase"/>
+
 <img src="https://img.shields.io/badge/%20-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=00599C&labelColor=0d1117" alt="C++"/>
 <img src="https://img.shields.io/badge/%20-PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=3776AB&labelColor=0d1117" alt="Python"/>
 <img src="https://img.shields.io/badge/%20-GITHUB-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub"/>
 <img src="https://img.shields.io/badge/%20-CLOUDFLARE-F38020?style=for-the-badge&logo=cloudflare&logoColor=F38020&labelColor=0d1117" alt="Cloudflare"/>
 <img src="https://img.shields.io/badge/%20-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Vercel"/>
-<img src="https://img.shields.io/badge/%20-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=E34F26&labelColor=0d1117" alt="HTML5"/>
-<img src="https://img.shields.io/badge/%20-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=1572B6&labelColor=0d1117" alt="CSS3"/>
-<img src="https://img.shields.io/badge/%20-JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=0d1117" alt="JavaScript"/>
+
+
 <img src="https://img.shields.io/badge/%20-ARDUINO-00979D?style=for-the-badge&logo=arduino&logoColor=00979D&labelColor=0d1117" alt="Arduino"/>
 <img src="https://img.shields.io/badge/%20-VS%20CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC&labelColor=0d1117" alt="VS Code"/>
 </p>
