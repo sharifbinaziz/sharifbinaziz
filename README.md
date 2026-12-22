@@ -2,9 +2,7 @@
 <img src="hero.svg" width="100%" alt="Animated coding robot"/>
 </p>
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00C2FF&center=true&vCenter=true&width=620&lines=Building+websites+with+love+%F0%9F%8C%90;Experimenting+with+IoT+%26+Robotics+%F0%9F%A4%96;Robotics+is+my+favorite+playground+%F0%9F%A6%BE;Capturing+moments+through+photography+%F0%9F%93%B8;Learning+C%2B%2B+and+Python+%F0%9F%90%8D;Learning+Supabase+and+something+new+every+day+%F0%9F%9A%80" alt="Typing animation"/>
-</p>
+
 
 <p align="center">
 <a href="https://sharifbinaziz.web.app"><img src="https://img.shields.io/badge/Portfolio-sharifbinaziz.web.app-FFCA28?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0d1117" alt="Portfolio"/></a>
